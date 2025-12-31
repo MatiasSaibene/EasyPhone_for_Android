@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">EasyPhone</string>
+    <string name="make_the_call_txt">Make the call</string>
+    <string name="end_call_txt">End call</string>
+    <string name="delete_last_written_number_or_character_txt">Delete last written number or character</string>
+    <string name="dial_number_txt">Dial number...</string>
+    <string name="permission_to_call_denied_txt">Permission to call denied</string>
+    <string name="open_phonebook_txt">Open phonebook</string>
+    <string name="back_txt">Back</string>
+    <string name="contacts_list_txt">Contacts list</string>
+    <string name="permissions_needed_to_display_contacts_txt">Permissions needed to display contacts</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Teléfono Fácil</string>
+    <string name="make_the_call_txt">Realizar la llamada</string>
+    <string name="end_call_txt">Terminar llamada</string>
+    <string name="delete_last_written_number_or_character_txt">Eliminar el último número o caracter escrito</string>
+    <string name="dial_number_txt">Marcar número...</string>
+    <string name="permission_to_call_denied_txt">Permiso para llamar denegado</string>
+    <string name="open_phonebook_txt">Abrir agenda telefónica</string>
+    <string name="back_txt">Atrás</string>
+    <string name="contacts_list_txt">Lista de contactos</string>
+    <string name="permissions_needed_to_display_contacts_txt">Se necesitan permisos para mostrar los contactos</string>
+</resources>
