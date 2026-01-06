@@ -9,3 +9,12 @@ The application consists of only two screens: one for dialing numbers and anothe
 
 
 ####The application is in an early stage of development and contains support for English and Spanish languages, although it does not contain much text itself.
+
+
+## Credits and Attributions
+
+### Fonts
+This project uses the following typefaces under the [SIL Open Font License, 1.1](https://scripts.sil.org/OFL):
+
+* **Michroma**: Designed by Vernon Adams. [Michroma](https://fonts.google.com/specimen/Michroma).
+* **Alegreya Sans**: Designed by Juan Pablo del Peral & Huerta Tipográfica. [Alegreya Sans](https://fonts.google.com/specimen/Alegreya+Sans).
